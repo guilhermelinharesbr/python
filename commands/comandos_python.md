@@ -4,8 +4,14 @@
 
 ### Sumário
 
-- [Definição]()
-- [Exemplos]()
+- [Definição](#definição)
+- [Exemplos](#exemplos)
+
+---
+
+#### Definição
+
+Neste artigo serão mostrados comandos que são usados para trabalhar como Python3.
 
 ---
 
@@ -15,5 +21,8 @@ Ex: Mostra os comandos que podem ser usados pelo Python:
 
 ```bash
 python3 --help
-
 ```
+
+
+
+---
