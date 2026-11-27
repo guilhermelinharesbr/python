@@ -23,6 +23,19 @@ Ex: Mostra os comandos que podem ser usados pelo Python:
 python3 --help
 ```
 
+Ex2: Mostra a versão do Python:
+
+```bash
+python3 --version 
+ou 
+python -V
+```
+
+Ex3: Entra dentro do interpretador de Python:
+
+```bash
+python3
+```
 
 
 ---
