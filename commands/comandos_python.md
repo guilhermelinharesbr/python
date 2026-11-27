@@ -37,5 +37,13 @@ Ex3: Entra dentro do interpretador de Python:
 python3
 ```
 
+Ex4: Sai do interpretador de Python:
+
+```bash
+CTRL + D
+ou 
+exit()
+```
+
 
 ---
